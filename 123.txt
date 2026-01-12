@@ -1,0 +1,392 @@
+<html>
+<head>  
+
+                    <title>
+                           WELCOME TO "JTEC" IMPORT PC
+                    </title>
+
+
+                     
+
+
+
+
+
+              </head>
+              <body>
+                         <center><h1>
+                                       "JTECH IMPORT PC SHOP"
+ 
+                          </h1></center>
+
+                          <center><img src="1.webp" hight=750 width=750
+
+
+  
+                           <u><p><h3>
+
+                                   CREATED BY:ˌsēˌēˈō
+                                                    JULIUS TENIO
+
+
+                          </u></p></h3>
+
+                            <u><p><h3>
+ 
+                                           ADDRESS:Prk2,Mckinley,Sulop, Davao Del Sur 
+
+
+
+                             </u></p></h3>
+                               <u><p><h3> CONTACT: 09754536070
+
+                                    
+
+                                            
+
+
+                                </u></p></h3>
+             
+                                                      
+                               <u><p style="text-align: right;"><h4>
+                                         
+                                         
+                                                
+                                      Page · Computer Store
+
+                                      Jtechpcstore@gmail.com
+
+                                     Jtechpcstore.com
+
+                                      Open now! </p><h4></u>
+                             
+
+                                    <p  style="text-align: justify;">
+                                                                    
+                                                  FIRST:   [We provide you the best pc parts depending on your needs, and budget. starting from work from home PC.
+                                      
+                                      </p> 
+
+                                                 <p  style="text-align: justify;">Available!!
+                                                  </p>                 
+
+
+
+                                           <u><p style="text-align: justify;">Headsets: Such as an Antryx model.
+                                                  
+                                                                      </p></u>
+
+                                                 <u> <p style="text-align: justify;">Speakers: Offering items like an "ARGB Speaker".</p></u>
+
+
+                                                <u>  <p style="text-align: justify;">Storage Devices: Mentioning "Blitz Pendrive" models.</p></u>
+
+
+                                                 <u>  <p  style="text-align: justify;">Gaming Consoles/Accessories: Products related to gaming are listed.</p></u>
+
+                                                 
+
+                                              <center><img src="9.webp" hight=350 width=350
+
+                                                        <p style="text-align: justify;">Headsets: Such as an Antryx model. PRICE: 300</p>
+                                                   <p style="text-align: justify;">A headset is a wearable device combining headphones (earpieces) and often a microphone, worn on the
+                                                  head for hands-free audio listening and communication, used for calls, gaming, virtual reality (VR), or computer use. It allows users to hear audio and speak into the mic,
+                                                    enabling simultaneous tasks like talking on the phone while using a computer. </p>
+                                                             <center><img src="7.webp" hight=350 width=350                            
+
+
+                                                            <p style="text-align: justify;">Headsets: Such as an Antryx BFS model. PRICE 500</p>
+                                                                                 <p style="text-align: justify;">A headset is a wearable device combining headphones (earpieces) and often a microphone,
+                                                              worn on the head for hands-free audio listening and communication, used for calls, gaming, virtual reality (VR), or computer use. It allows users to hear audio 
+                                                           and speak into the mic, enabling simultaneous tasks like talking on the phone while using a computer. </p>
+                                                                      <center><img src="5.webp" hight=350 width=350
+
+                                
+                                                          <p style="text-align: justify;">Headsets: Such as an Antryx Bdouble model. PRICE 800</p>
+                                                                          <p style="text-align: justify;">A HyperX headset is a popular brand of gaming headset known for combining ergonomic comfort
+                                                          (signature memory foam), durable builds (aluminum frames), and high-quality audio (50mm+ drivers, virtual 7.1/DTS spatial audio), featuring detachable noise-canceling 
+                                                            mics and multiplatform compatibility for immersive gaming, streaming, and general use. Key features often include plush cushioning, clear audio for positional awareness,
+                                                        easy-access controls, and wireless or wired options for PC, console, and mobile. </p>
+                                                           
+                                                                   <center><img src="8.webp" hieght=350 width=350
+
+                                                         <p style="text-align: justify;">G's Gaming Experience PC Rig PRICE [50K}</p>
+									
+                                                   <p style="text-align: justify;">Justification and Clarification of the Computer Setup</p>  
+                                                   
+
+      <p style="text-align: justify;">The arrangement of a computer's components is designed around the core functions of input, processing, storage, and output, with each part playing a crucial, interconnected role. </p>  
+     <p style="text-align: justify;">"Hardware Components"</p>                                                  
+
+    <p style="text-align: justify;">Motherboard: The backbone of the system. All other internal components plug into the motherboard, which facilitates communication and power distribution between them.</p> 
+
+ <p style="text-align: justify;">Central Processing Unit (CPU): Known as the "brain," the CPU executes instructions and processes data. Its speed and efficiency determine the overall performance of the computer.</p> 
+
+ <p style="text-align: justify;">Random Access Memory (RAM): This is the computer's temporary, high-speed workspace where data and programs currently in use are stored. More RAM allows for better multitasking and smoother performance.</p> 
+ <p style="text-align: justify;">Storage (HDD/SSD): Unlike RAM, storage devices save data and programs permanently, even when the power is off. Solid State Drives (SSDs) are faster than traditional Hard Disk Drives (HDDs).</p> 
+ <p style="text-align: justify;">Power Supply Unit (PSU): Converts AC power from a wall outlet into the DC voltages needed by the internal components, ensuring a consistent and reliable power flow.</p> 
+ <p style="text-align: justify;">Case and Cooling Fans: The case houses and protects the internal components, while cooling fans are necessary to dissipate the heat produced during operation, preventing overheating and potential damage.</p> 
+	
+			<center><img src="4.webp" hieght=350 width=350
+
+			<p style="text-align: justify;">Logitech G Gaming Driving Force Shifter PRICE : 3,594</p>
+<p style="text-align: justify;">Product Description
+The sim racing shifter for G29 and G920 Driving Force Racing Wheels. Add realistic shifting to your racing wheel setup and to the latest PC and console racing titles. Driving Force Shifter completes your racing rig with smooth six-speed shifting, authentic solid steel and leather construction, and built-in clamps for secure mounting to a table or racing rig. Get set for a high-performance shifting experience through every hairpin turn and straightaway.</p>
+				<center><img src="10.webp" hieght=350 width=350
+				<p style="text-align: justify;"><p style="text-align: justify;">ASUS Vivobook 14" FHD Laptop Core i3-1315U 8GB RAM / 128GB SSD, Win 11 Home Quiet Blue PRICE : 16,731</p>
+
+<p style="text-allign: justify;">Product Description
+● Brand - ASUS
+
+● Model Number - X1404VA-I38128
+
+● Product Name - Vivobook 14 14" FHD Laptop - Intel Core i3 - 8GB Memory - 128GB SSD
+
+● Color - Quiet Blue
+
+● Year of Release - 2025
+
+
+
+● Display Type - LED
+
+● Screen Size - 14 inches
+
+● Screen Resolution - 1920 x 1080 (Full HD)
+
+● Touch Screen - No
+
+● Refresh Rate - 60Hz
+
+● Display Surface - Anti-glare
+
+● Brightness - 250 nits
+
+
+
+● Processor Brand - Intel
+
+● Processor Model - Intel 13th Generation Core i3
+
+● Processor Model Number - 1315U
+
+● CPU Base Clock Frequency - 1.2 gigahertz
+
+● CPU Boost Clock Frequency - 4.5 gigahertz
+
+● Number of CPU Cores - 6-core
+
+● Neural Processing Unit (NPU - )No
+
+
+
+● Storage Type - SSD
+
+● Total Storage Capacity - 128 gigabytes
+
+● Solid State Drive Capacity - 128 gigabytes
+
+● Solid State Drive Interface - PCIe 3.0
+
+● System Memory (RAM - )8 gigabytes
+
+● Type of Memory (RAM) - DDR4
+
+● System Memory RAM Speed - 3200 megahertz
+
+● Graphics Type - Integrated
+
+● GPU Brand - Intel
+
+● Graphics - Intel UHD Graphics
+
+
+
+● Operating System - Windows 11 Home
+
+● ConnectivityDisplay Connector(s) - 1 x HDMI 1.4
+
+● Number of HDMI Outputs (Total) - 1
+
+● USB Ports - 1 x USB-A 2.0, 2 x USB-A 3.2, 1 x USB-C 3.2
+
+● Number of USB Ports (Total) - 4
+
+● Number of USB-C Charging Ports - 1
+
+● Headphone Jack - Yes
+
+● Wireless Connectivity - Wi-Fi, Bluetooth
+
+● Wireless Standard - AC
+
+● Wireless Networking Standard - Wi-Fi 5
+
+● CPU Cooling System - Air
+
+
+
+● Power Supply Maximum Wattage - 45 watts
+
+● Battery Cell - s3-cell
+
+● Battery Chemistry - Lithium-ion
+
+
+
+● Front-Facing Camera - Yes
+
+● Front Facing Camera Video Resolution - 720p
+
+● Built-In Microphone - Yes
+
+
+
+● Backlit Keyboard - No
+
+● Security Feature - sPrivacy camera
+
+● Casing Material - Plastic
+
+
+
+Brand - ASUS
+
+Model Number - X1404VA-I38128
+
+Product Name - Vivobook 14 14" FHD Laptop - Intel Core i3 - 8GB Memory - 128GB SSD
+
+Color - Quiet Blue
+
+Year of Release - 2025
+
+Display Type - LED
+
+Screen Size - 14 inches
+
+Screen Resolution - 1920 x 1080 (Full HD)
+
+Touch Screen - No
+
+Refresh Rate - 60Hz
+
+Display Surface - Anti-glare
+
+Brightness - 250 nits
+
+Processor Brand - Intel
+
+Processor Model - Intel 13th Generation Core i3
+
+Processor Model Number - 1315U
+
+CPU Base Clock Frequency - 1.2 gigahertz
+
+CPU Boost Clock Frequency - 4.5 gigahertz
+
+Number of CPU Cores - 6-core
+
+Neural Processing Unit (NPU - )No
+
+Storage Type - SSD
+
+Total Storage Capacity - 128 gigabytes
+
+Solid State Drive Capacity - 128 gigabytes
+
+Solid State Drive Interface - PCIe 3.0
+
+System Memory (RAM - )8 gigabytes
+
+Type of Memory (RAM) - DDR4
+
+System Memory RAM Speed - 3200 megahertz
+
+Graphics Type - Integrated
+
+GPU Brand - Intel
+
+Graphics - Intel UHD Graphics
+
+Operating System - Windows 11 Home
+
+ConnectivityDisplay Connector(s) - 1 x HDMI 1.4
+
+Number of HDMI Outputs (Total) - 1
+
+USB Ports - 1 x USB-A 2.0, 2 x USB-A 3.2, 1 x USB-C 3.2
+
+Number of USB Ports (Total) - 4
+
+Number of USB-C Charging Ports - 1
+
+Headphone Jack - Yes
+
+Wireless Connectivity - Wi-Fi, Bluetooth
+
+Wireless Standard - AC
+
+Wireless Networking Standard - Wi-Fi 5
+
+CPU Cooling System - Air
+
+Power Supply Maximum Wattage - 45 watts
+
+Battery Cell - s3-cell
+
+Battery Chemistry - Lithium-ion
+
+Front-Facing Camera - Yes
+
+Front Facing Camera Video Resolution - 720p
+
+Built-In Microphone - Yes
+
+Backlit Keyboard - No
+
+Security Feature - sPrivacy camera
+
+Casing Material - Plastic
+
+​</body>
+
+
+body {
+  background-color: beige;
+}
+h1 {
+  color: navy;
+}
+p {
+  color: maroon;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+																								
+             				
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ </html>         
